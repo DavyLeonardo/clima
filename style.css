@@ -1,0 +1,44 @@
+main{
+background-image: url(d20d909b30afad321e03b8a465f6eed6.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+min-height: 100vh;
+min-width: 100vh;
+ border-radius: 8px;
+
+}
+
+
+
+
+
+.weather-app {
+   
+
+  background-image: url(b9ee3903998c2d1e2cea36c9509f0236.jpg);
+  background-size: cover;
+  background-repeat: space;
+  margin-inline-end: 800px;
+  margin-inline-start: 100px;
+justify-items: center;
+ border-radius: 8px;
+justify-self: right;
+}
+.weather-form {
+display: flex;
+    gap: 10px;
+}
+.weather-result {
+    text-align: center;
+    min-height: 1500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px;
+}
+.weather-result .temperatura {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
